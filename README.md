@@ -1,6 +1,6 @@
 Visual Statistics
 ====
-![Min. LMS Version](https://raw.githubusercontent.com/AF-1/sobras/main/badges/VisualStatistics/min-lms.svg)<br>
+<picture><img src="https://raw.githubusercontent.com/AF-1/sobras/main/badges/VisualStatistics/min-lms.svg" alt="Min. LMS Version"></picture><br>
 
 <img src="screenshots/vs_icon.png" align="right" width="90px">With **Visual Statistics**[^1] you can display statistics of your LMS music library using all kinds of charts. Hovering over segments, bars or data points will display more information.<br>
 
